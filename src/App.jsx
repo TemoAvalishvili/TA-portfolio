@@ -17,7 +17,7 @@ const App = () => {
 
   const mainRef = useRef();
   const [showFloatingNav, setShowFloatingNav] = useState(true);
-  const [siteYPostion, setSiteYPosition] = useState(0);
+  const [siteYPosition, setSiteYPosition] = useState(0);
 
   const showFloatingNavHandler = () => {
     setShowFloatingNav(true);
@@ -29,8 +29,8 @@ const App = () => {
 
   const floatingNavToggleHandler = () => {
     if (
-      siteYPostion < mainRef?.current?.getBoundingClientRect().y - 20 ||
-      siteYPostion > mainRef?.current?.getBoundingClientRect().y + 20
+      siteYPosition < mainRef?.current?.getBoundingClientRect().y - 20 ||
+      siteYPosition > mainRef?.current?.getBoundingClientRect().y + 20
     ) {
       showFloatingNavHandler();
     } else {
@@ -42,10 +42,8 @@ const App = () => {
 
   useEffect(() => {
     const checkYPosition = setInterval(floatingNavToggleHandler, 2000);
-
-    // cleanup function
     return () => clearInterval(checkYPosition);
-  }, [siteYPostion]);
+  }, [siteYPosition]);
 
   return (
     <main

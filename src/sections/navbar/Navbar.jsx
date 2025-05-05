@@ -1,6 +1,7 @@
 import Logo from "../../assets/logo.jpg";
 import data from "./data";
 import { IoIosColorPalette } from "react-icons/io";
+import { Link } from "react-scroll";
 import { useModalContext } from "../../context/modal-context";
 import "./navbar.css";
 
@@ -16,10 +17,20 @@ const Navbar = () => {
         <ul className="nav__menu">
           {data.map((item) => (
             <li key={item.id}>
-              <a href={item.link}>{item.title}</a>
+              <Link
+                to={item.link}
+                smooth={true}
+                duration={500}
+                offset={-80}
+                spy={true}
+                activeClass="active"
+              >
+                {item.title}
+              </Link>
             </li>
           ))}
         </ul>
+
         <button id="theme__icon" onClick={showModalHandler}>
           <IoIosColorPalette />
         </button>
