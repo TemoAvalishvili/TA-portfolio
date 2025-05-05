@@ -1,4 +1,5 @@
 import { links, socials } from "./data";
+import { Link } from "react-scroll";
 import "./footer.css";
 
 const Footer = () => {
@@ -8,7 +9,14 @@ const Footer = () => {
         <ul className="nav__menu">
           {links.map((fLink) => (
             <li key={fLink.id}>
-              <a href={fLink.link}>{fLink.title}</a>
+              <Link
+                to={fLink.link.replace("#", "")}
+                smooth={true}
+                duration={500}
+                offset={-70}
+              >
+                {fLink.title}
+              </Link>
             </li>
           ))}
         </ul>
