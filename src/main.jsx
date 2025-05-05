@@ -1,15 +1,17 @@
-import ReactDOM from 'react-dom/client'
-import App from './App';
-import { ModalProvider } from './context/modal-context';
-import { ThemeProvider } from './context/theme-context';
-import './index.css'
+import ReactDOM from "react-dom/client";
+import App from "./App";
+import { ModalProvider } from "./context/modal-context";
+import { ThemeProvider } from "./context/theme-context";
+import { BrowserRouter } from "react-router-dom";
+import "./index.css";
 
-
-const root = ReactDOM.createRoot(document.querySelector('#root'));
+const root = ReactDOM.createRoot(document.querySelector("#root"));
 root.render(
+  <BrowserRouter>
     <ThemeProvider>
-    <ModalProvider>
-        <App/>
-    </ModalProvider>
+      <ModalProvider>
+        <App />
+      </ModalProvider>
     </ThemeProvider>
+  </BrowserRouter>
 );

@@ -27,14 +27,20 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  cursor: pointer;
 }
 
 .nav__logo {
   width: 2.5rem;
   border-radius: 50%;
   overflow: hidden;
+  transition: box-shadow 0.4s ease, transform 0.3s ease;
 }
-
+.nav__logo:hover {
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.3),
+    0 0 24px rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
 .nav__menu {
   display: flex;
   gap: 3.5rem;

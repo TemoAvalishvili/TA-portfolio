@@ -24,6 +24,7 @@
 
 .card.portfolio__project {
   animation: animateProject 800ms ease-in forwards;
+  cursor: pointer;
 }
 
 @keyframes animateProject {

@@ -11,9 +11,15 @@ const Navbar = () => {
   return (
     <nav>
       <div className="container nav__container">
-        <a href="index.html" className="nav__logo">
+        <Link
+          to="header"
+          smooth={true}
+          duration={500}
+          offset={-80}
+          className="nav__logo"
+        >
           <img src={Logo} alt="Logo" />
-        </a>
+        </Link>
         <ul className="nav__menu">
           {data.map((item) => (
             <li key={item.id}>
