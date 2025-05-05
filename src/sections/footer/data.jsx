@@ -2,7 +2,7 @@ import { AiFillLinkedin } from "react-icons/ai";
 import { AiFillGithub } from "react-icons/ai";
 
 export const links = [
-  { id: 1, link: "#", title: "Home" },
+  { id: 1, link: "header", title: "Home" },
   { id: 2, link: "#about", title: "About" },
   { id: 3, link: "#services", title: "Services" },
   { id: 4, link: "#portfolio", title: "Portfolio" },
