@@ -1,12 +1,14 @@
 import Logo from "../../assets/logo.jpg";
-import data from "./data";
 import { IoIosColorPalette } from "react-icons/io";
 import { Link } from "react-scroll";
 import { useModalContext } from "../../context/modal-context";
+import { useNavLinks } from "./data";
+import LanguageDropdown from "./LanguageDropdown";
 import "./navbar.css";
 
 const Navbar = () => {
   const { showModalHandler } = useModalContext();
+  const navLinks = useNavLinks();
 
   return (
     <nav>
@@ -20,8 +22,9 @@ const Navbar = () => {
         >
           <img src={Logo} alt="Logo" />
         </Link>
+
         <ul className="nav__menu">
-          {data.map((item) => (
+          {navLinks.map((item) => (
             <li key={item.id}>
               <Link
                 to={item.link}
@@ -37,9 +40,12 @@ const Navbar = () => {
           ))}
         </ul>
 
-        <button id="theme__icon" onClick={showModalHandler}>
-          <IoIosColorPalette />
-        </button>
+        <div className="nav__right">
+          <LanguageDropdown />
+          <button id="theme__icon" onClick={showModalHandler}>
+            <IoIosColorPalette />
+          </button>
+        </div>
       </div>
     </nav>
   );
