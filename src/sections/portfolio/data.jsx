@@ -1,6 +1,7 @@
 import Image1 from "../../assets/project1.jpg";
 import Image2 from "../../assets/project2.jpg";
 import Image3 from "../../assets/project3.jpg";
+import Image4 from "../../assets/project4.png";
 
 const data = [
   {
@@ -26,6 +27,14 @@ const data = [
     title: "Wifisher",
     desc: "WiFisher is a WiFi Marketing software both for venue owners and advertisers that want to advertiser at different venues",
     website: "https://wifisher.com/",
+  },
+  {
+    id: 4,
+    category: "Fullstack",
+    image: Image4,
+    title: "Samgoripark",
+    desc: "Property Invest Group is a real estate development and investment company specializing in the creation of high-quality residential and commercial spaces. The company focuses on delivering modern, sustainable, and community-oriented living environments while offering attractive investment opportunities in the property sector.",
+    website: "https://samgoripark.ge/",
   },
 ];
 
